@@ -1,16 +1,47 @@
-## Hi there 👋
+<h1 align="center">👋 ¡Hi, I'm Liz Daisy Pillajo Cabrera!</h1>
 
-<!--
-**LizPillajo/LizPillajo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+🎓 Student of <strong>Information Systems Engineering</strong> in Ecuador.<br>
+💻 Passionate about technology, continuous learning, and <strong>Cybersecurity</strong>.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 About me
+
+- 🔹 I have basic knowledge of **HTML**, **CSS**, and **JavaScript**.
+- 🔹 I have worked with databases such as **PostgreSQL**, **MySQL**, and **SQL Server**.  
+- 🔹 I use languages such as **Python** and **Java** in academic projects.
+- 🔹 Experience in configuring **switches** and **routers** (TI I and II courses).  
+- 🔹 I have used **virtual machines** in **VMware** for security practices.
+- 🔹 I am also interested in 3D modeling with **Blender**, **SketchUp**, and **Unity**.  
+
+---
+
+### 🚀 Right now I am...
+
+- 🌐 Learning more about **cybersecurity** and analysis tools.
+- 🧩 Strengthening my knowledge of **web and backend development**.
+- 🧠 Experimenting with small projects to improve my technical skills.
+
+---
+
+### 🛠️ Technologies I use or am learning
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,mysql,postgres,vscode,git,unity,blender" />
+</p>
+
+---
+
+### 📫 How to contact me
+
+📧 **lizpillajo1912@gmail.com**  
+🌍 https://github.com/LizPillajo
+
+---
+
+<p align="center">
+✨ “You never stop learning when you're truly passionate about something.” ✨
+</p>
+
